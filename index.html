@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Underwater · Wallpaper downloads</title>
+  <meta name="description" content="Download wallpapers for Mac and Samsung Galaxy phones. The Mac screensaver is a separate download.">
+  <meta name="theme-color" content="#041421">
+  <meta property="og:title" content="Underwater · Wallpaper downloads">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Wallpapers for Mac and Samsung Galaxy phones. Screensaver for Mac.">
+  <meta property="og:image" content="media/sharks-desktop.jpg">
+  <meta property="og:image:alt" content="Sharks in open water">
+  <link rel="icon" href="media/waves.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></symbol>
+    <symbol id="mobile" viewBox="0 0 24 24"><rect x="5.5" y="1.5" width="13" height="21" rx="2.7"/><path d="M11 19.5h2"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5 19 12 7 19.5Z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+  </svg>
+
+  <header>
+    <video src="media/sharks-phone-preview.mp4" poster="media/sharks-phone.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="wrap intro">
+      <img class="waves" src="media/waves.svg" alt="" width="58" height="32">
+      <h1>Underwater</h1>
+      <p>Happy birthday bro! I made you some underwater worlds</p>
+      <nav aria-label="Downloads">
+        <a href="#mac"><svg aria-hidden="true"><use href="#monitor"/></svg>Mac</a>
+        <a href="#phone"><svg aria-hidden="true"><use href="#mobile"/></svg>Phone</a>
+      </nav>
+      <button id="motion" type="button" aria-label="Play preview" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path class="play" d="M7 4.5 19 12 7 19.5Z"/><path class="pause" d="M7 5v14M17 5v14"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="hint" hidden>Download the Mac files on your Mac.</p>
+    <section id="mac" aria-labelledby="mac-title">
+      <div class="app-intro">
+        <p class="label"><svg aria-hidden="true"><use href="#monitor"/></svg>macOS 13 or later</p>
+        <h2 id="mac-title">Live wallpaper for Mac</h2>
+        <p>One app runs all scenes behind your desktop icons. Choose <strong>Scene</strong> under the fish icon in the menu bar.</p>
+        <a class="download" href="downloads/Underwater.zip" download><svg role="img" aria-label="Download"><use href="#download"/></svg>Underwater (ZIP)<span data-file="downloads/Underwater.zip">1 MB</span></a>
+      </div>
+      <div class="scenes">
+        <figure>
+          <a class="live" href="preview/?scene=sharks" aria-label="Preview Sharks">
+            <img src="media/sharks-desktop.jpg" alt="Sharks in open water" width="1920" height="1200">
+            <span><svg aria-hidden="true"><use href="#play"/></svg>Preview</span>
+          </a>
+          <figcaption>
+            <h3>Sharks (open ocean)</h3>
+            <p>Hold the cursor still for two seconds to draw a whitetip closer.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="live" href="preview/?scene=axolotl" aria-label="Preview Axolotl">
+            <img src="media/axolotl-desktop.jpg" alt="Axolotl between plants" width="1152" height="720">
+            <span><svg aria-hidden="true"><use href="#play"/></svg>Preview</span>
+          </a>
+          <figcaption>
+            <h3>Axolotl</h3>
+            <p>It follows the cursor and may snap at it.</p>
+            <small><a href="preview/?scene=axolotl-pink">Preview Axolotl (pink)</a></small>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="live" href="preview/?scene=cuttlefish" aria-label="Preview Cuttlefish">
+            <img src="media/cuttlefish-desktop.jpg" alt="Striped cuttlefish" width="1152" height="720">
+            <span><svg aria-hidden="true"><use href="#play"/></svg>Preview</span>
+          </a>
+          <figcaption>
+            <h3>Cuttlefish</h3>
+            <p>It may strike at a slow cursor or release ink to escape a fast one.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a class="live" href="preview/?scene=reef" aria-label="Preview Coral reef">
+            <img src="media/reef-desktop.jpg" alt="Fish above a coral reef" width="1152" height="720">
+            <span><svg aria-hidden="true"><use href="#play"/></svg>Preview</span>
+          </a>
+          <figcaption>
+            <h3>Coral reef</h3>
+            <p>Hold the cursor still to make damselfish charge it.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <details>
+        <summary>Install and open the app</summary>
+        <ol>
+          <li>Unzip <strong>Underwater.zip</strong>.</li>
+          <li>Drag <strong>Underwater</strong> into <strong>Applications</strong>.</li>
+        </ol>
+        <p>Apple hasn’t notarised the app. macOS shows a warning the first time you open it.</p>
+        <p><strong>macOS 15 Sequoia or 26 Tahoe</strong></p>
+        <ol>
+          <li>Try to open <strong>Underwater</strong> once.</li>
+          <li>Open <strong>System Settings</strong>.</li>
+          <li>Click <strong>Privacy &amp; Security</strong>.</li>
+          <li>Scroll down to the warning about <strong>Underwater</strong>.</li>
+          <li>Click <strong>Open Anyway</strong>.</li>
+          <li>Confirm that you want to open the app.</li>
+        </ol>
+        <p><strong>macOS 13 Ventura or 14 Sonoma</strong></p>
+        <ol>
+          <li>Control-click (right-click) <strong>Underwater</strong> in <strong>Applications</strong>.</li>
+          <li>Choose <strong>Open</strong>.</li>
+          <li>Click <strong>Open</strong> in the warning.</li>
+        </ol>
+        <p><strong>Change the wallpaper</strong></p>
+        <ol>
+          <li>Click the fish icon in the menu bar.</li>
+          <li>Open <strong>Scene</strong>.</li>
+          <li>Choose <strong>Sharks (open ocean)</strong>, <strong>Axolotl</strong>, <strong>Axolotl (pink)</strong>, <strong>Cuttlefish</strong> or <strong>Coral reef</strong>.</li>
+        </ol>
+        <p>The fish menu also includes <strong>Quality</strong>, <strong>Pause</strong>, <strong>Open at Login</strong>, <strong>Set a Still as Desktop Picture</strong> and <strong>Quit</strong>.</p>
+      </details>
+    </section>
+
+    <section id="saver" aria-labelledby="saver-title">
+      <a class="preview live" href="preview/?scene=axolotl-saver" aria-label="Preview Axolotl screensaver">
+        <img src="media/axolotl-desktop.jpg" width="1152" height="720" alt="Axolotl in a canal">
+        <span><svg aria-hidden="true"><use href="#play"/></svg>Preview</span>
+      </a>
+      <div>
+        <p class="label"><svg aria-hidden="true"><use href="#monitor"/></svg>macOS</p>
+        <h2 id="saver-title">Axolotl screensaver</h2>
+        <p>The axolotl moves through its canal. No cursor needed.</p>
+        <a class="download" href="downloads/Axolotl-saver.zip" download><svg role="img" aria-label="Download"><use href="#download"/></svg>Axolotl (ZIP)<span data-file="downloads/Axolotl-saver.zip">213.3 KB</span></a>
+        <details>
+          <summary>Install or remove the screensaver</summary>
+          <ol>
+            <li>Unzip <strong>Axolotl-saver.zip</strong>.</li>
+            <li>Double-click <strong>Axolotl.saver</strong>.</li>
+            <li>Select <strong>Install for this user only</strong>.</li>
+            <li>Click <strong>Install</strong>.</li>
+          </ol>
+          <p><strong>If macOS shows a warning</strong></p>
+          <ol>
+            <li>Open <strong>System Settings</strong>.</li>
+            <li>Click <strong>Privacy &amp; Security</strong>.</li>
+            <li>Scroll down to the warning about <strong>Axolotl.saver</strong>.</li>
+            <li>Click <strong>Open Anyway</strong>.</li>
+            <li>Confirm that you want to open the file.</li>
+          </ol>
+          <p><strong>Select the screensaver</strong></p>
+          <ol>
+            <li>Open <strong>System Settings</strong>.</li>
+            <li>Click <strong>Screen Saver</strong>.</li>
+            <li>On macOS 14 or later, scroll to <strong>Other</strong>.</li>
+            <li>Select <strong>Axolotl</strong>.</li>
+          </ol>
+          <p><strong>Remove the screensaver</strong></p>
+          <ol>
+            <li>Select another screensaver in <strong>Screen Saver</strong>.</li>
+            <li>In <strong>Finder</strong>, open the <strong>Go</strong> menu.</li>
+            <li>Choose <strong>Go to Folder</strong>.</li>
+            <li>Enter <code>~/Library/Screen Savers/</code>.</li>
+            <li>Press <strong>Return</strong>.</li>
+            <li>Move <strong>Axolotl.saver</strong> to the <strong>Trash</strong>.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section id="phone" aria-labelledby="phone-title">
+      <div class="preview handset"><img src="media/sharks-phone.jpg" alt="Shark wallpaper on a phone" width="646" height="1400"></div>
+      <div>
+        <p class="label"><svg aria-hidden="true"><use href="#mobile"/></svg>Samsung Galaxy</p>
+        <h2 id="phone-title">Phone wallpaper</h2>
+        <p>12-second video loop for your lock screen or home screen.</p>
+        <small>1080 × 2340 · H.264</small>
+        <a class="download" href="downloads/sharks-phone.mp4" download><svg role="img" aria-label="Download"><use href="#download"/></svg>Sharks (MP4)<span data-file="downloads/sharks-phone.mp4">24.7 MB</span></a>
+        <details>
+          <summary>Set the phone wallpaper</summary>
+          <ol>
+            <li>Download the video on your phone.</li>
+            <li>Open the video in <strong>Gallery</strong>.</li>
+            <li>Tap <strong>⋮ (More)</strong>.</li>
+            <li>Tap <strong>Set as wallpaper</strong>.</li>
+            <li>Select <strong>Lock screen</strong> or <strong>Home screen</strong>. You can select both.</li>
+            <li>Trim the video if prompted.</li>
+            <li>Tap <strong>Done</strong>.</li>
+          </ol>
+          <p>Steps vary by One UI version.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">No tracking.</footer>
+</body>
+</html>

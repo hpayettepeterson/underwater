@@ -1,0 +1,294 @@
+:root {
+  color-scheme: dark;
+  --deep: #041421;
+  --paper: var(--deep);
+  --text: #f3fbff;
+  --muted: #b6cbd6;
+  --accent: #90ebdf;
+  --button: #90ebdf;
+  --line: #ffffff26;
+  --space: clamp(42px, 5vw, 82px);
+}
+
+* { box-sizing: border-box }
+body, figure, h1, h2, h3, p { margin: 0 }
+body {
+  background: var(--paper);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { width: min(89%, 1320px); margin-inline: auto }
+[hidden], .symbols { display: none }
+img, video { display: block; object-fit: cover }
+svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+a { color: inherit; text-decoration: none }
+button, nav a, .download, .live span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 46px;
+  border-radius: 100px;
+  font: 600 .9375rem/1.3 system-ui, sans-serif;
+  cursor: pointer;
+}
+button, nav a {
+  background: #05182666;
+  border: 1px solid #e1fbff66;
+  color: white;
+  backdrop-filter: blur(12px);
+}
+button { width: 46px; padding: 0 }
+button:hover, nav a:hover { background: #245069c9 }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 5px }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.08 }
+
+/* The portrait loop fills the top on phones. On wide screens its edges
+   fade into a strip of sunlit water from the matching desktop scene. */
+header {
+  background: var(--deep);
+  color: white;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+video, header::before, header::after { position: absolute; inset: 0; z-index: -1 }
+video { width: 100%; height: 100%; object-position: 50% 74%; z-index: -2 }
+header::before, header::after { content: "" }
+header::before {
+  background: url(media/sharks-phone.jpg) center top / 100% auto no-repeat;
+  mask-image: linear-gradient(black, transparent 38vw);
+}
+header::after { background: linear-gradient(transparent 41%, #041421b3 60%, var(--deep) 98%) }
+.intro {
+  position: relative;
+  padding-block: clamp(320px, 88vw, 520px) 2.25rem;
+}
+.waves { width: 46px; height: auto; margin-bottom: 1.1rem }
+h1 { font-size: clamp(3.35rem, 16.8vw, 6.8rem); letter-spacing: -.055em; margin-left: -.035em }
+.intro p { margin-top: .9rem; font-size: 1.125rem; line-height: 1.5; text-wrap: balance; color: #e4f2f7 }
+nav { display: flex; gap: .6rem; flex-wrap: wrap; margin-top: 1.8rem }
+nav a { flex: auto; padding: .6rem .65rem; font-size: .875rem; gap: .4rem }
+#motion { position: absolute; right: 0; top: 24px }
+#motion svg { width: 18px; height: 18px }
+.play { fill: currentColor }
+.pause { stroke-width: 3.4 }
+.playing .play, #motion:not(.playing) .pause { display: none }
+
+/* Downloads */
+#hint { color: var(--muted); font-size: .9375rem; margin-top: 1.75rem }
+section { padding-block: var(--space); border-bottom: 1px solid var(--line) }
+.preview {
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  background: #0c2d42;
+}
+.preview { aspect-ratio: 1.6; margin-bottom: 2rem }
+.preview > img { width: 100%; height: 100% }
+.live { display: block; position: relative }
+.live span {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  background: #041421c9;
+  color: white;
+  border: 1px solid #ffffff59;
+  backdrop-filter: blur(10px);
+  padding: 0 1rem 0 .75rem;
+  gap: .35rem;
+  min-height: 42px;
+}
+.live:hover span, .live:focus-visible span { background: var(--button); color: #032231 }
+.live:focus-visible { outline-offset: -4px }
+.live svg { width: 16px; height: 16px }
+.app-intro h2 + p { max-width: 43rem; text-wrap: balance }
+.scenes {
+  display: grid;
+  gap: clamp(1.5rem, 2vw, 2rem);
+  margin-top: 2rem;
+}
+.scenes figure {
+  background: color-mix(in srgb, var(--text) 4%, var(--paper));
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.scenes img { width: 100%; height: auto; aspect-ratio: 1.6 }
+.scenes figcaption { padding: clamp(1.25rem, 2vw, 1.65rem); font-size: 1rem; text-wrap: pretty }
+.scenes h3 {
+  font-size: clamp(1.75rem, 2.2vw, 2.1rem);
+  letter-spacing: -.035em;
+  margin-bottom: .65rem;
+}
+.scenes small { display: block; margin-top: .55rem; color: var(--accent) }
+.scenes small a { text-decoration: underline; text-underline-offset: .2em; padding-block: .4rem }
+.label {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--accent);
+  font-size: .8125rem;
+  font-weight: 650;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+h2 {
+  margin-block: 1rem;
+  letter-spacing: -.04em;
+  font-size: clamp(2.35rem, 3.5vw, 3.5rem);
+  text-wrap: balance;
+}
+section p:not(.label), ol, small, footer { color: var(--muted) }
+.download {
+  margin-top: 1.6rem;
+  min-height: 52px;
+  padding: .9rem 1.5rem;
+  background: var(--button);
+  color: #032231;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.download:hover { background: #b8fff3 }
+.download:focus-visible { outline-color: var(--accent) }
+.download span:not(:empty) { font-size: .875rem; font-weight: 500 }
+.download span:not(:empty)::before { content: '·'; margin-right: .55rem }
+.download span:empty { display: none }
+details { border-top: 1px solid var(--line); margin-top: 1.8rem; font-size: 1rem }
+summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+  font-weight: 550;
+}
+summary::-webkit-details-marker { display: none }
+summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: solid var(--accent);
+  border-width: 0 1.8px 1.8px 0;
+  margin: 0 6px 5px 14px;
+  transform: rotate(45deg);
+}
+details[open] summary::after { transform: rotate(225deg); margin-bottom: -5px }
+summary:hover { color: var(--accent) }
+ol { padding-left: 1.25rem; margin: .25rem 0 1rem }
+li { padding-left: .4rem }
+li::marker { color: var(--accent); font-weight: 600 }
+li + li, li p { margin-top: 1rem }
+strong { color: var(--text); font-weight: 600 }
+code { overflow-wrap: anywhere }
+.handset {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.23;
+  background: linear-gradient(#02344a40, #02162699), url(media/sharks-desktop.jpg) center/cover;
+}
+.handset::before { content: ""; position: absolute; inset: 0; backdrop-filter: blur(24px) }
+.handset img {
+  position: absolute;
+  height: 87%;
+  width: auto;
+  border: 5px solid #080f17;
+  outline: 1px solid #bdd6e4aa;
+  border-radius: 11% / 5%;
+  box-shadow: 0 12px 30px #0006;
+}
+small { font-size: .875rem }
+#phone small { display: block; margin-top: .6rem }
+@media (max-width: 390px), (min-width: 950px) and (max-width: 1030px) {
+  .download { padding-inline: 1rem }
+}
+#mac details { max-width: 46rem }
+footer { padding-block: 2rem 3rem; font-size: .9375rem }
+
+@media (max-width: 390px) {
+  nav { gap: .4rem }
+  nav a { padding-inline: .5rem; gap: .3rem }
+  nav svg { width: 17px }
+}
+@media (max-width: 355px) {
+  nav svg { display: none }
+}
+@media (min-width: 700px) {
+  .wrap { width: min(84%, 1320px) }
+  video { left: auto; width: 49%; object-position: center 47%; mask-image: linear-gradient(90deg, transparent, black 29%) }
+  header::before {
+    background: url(media/sharks-desktop.jpg) center top / 100% auto no-repeat;
+    transform: scaleX(-1);
+    mask-image: linear-gradient(black 2%, transparent 42%);
+  }
+  header::after {
+    background: linear-gradient(0deg, var(--deep), transparent 35%),
+      linear-gradient(90deg, #041421d9, #0414214d 46%, transparent 68%);
+  }
+  .intro {
+    min-height: clamp(510px, 41vw, 800px);
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding-block: 5rem 3rem;
+  }
+  .waves { width: 55px; margin-bottom: 1.5rem }
+  h1 { font-size: min(8.9vw, 9.25rem) }
+  .intro p { max-width: 45vw; font-size: clamp(1.15rem, 1.46vw, 1.5rem) }
+  nav { gap: .85rem; margin-top: 2.25rem }
+  nav a { padding-inline: 1.25rem; font-size: 1rem; gap: .6rem; min-height: 50px }
+  #motion { top: auto; bottom: 10% }
+  .handset { max-height: 520px; aspect-ratio: 1.4; width: 100% }
+}
+
+@media (min-width: 760px) {
+  .scenes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (min-width: 1100px) {
+  .app-intro { display: grid; grid-template-columns: 1fr auto; column-gap: 2rem }
+  .app-intro .download { grid-area: 1 / 2 / 4; align-self: center; margin: 0 }
+}
+@media (min-width: 1400px) {
+  .scenes { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem }
+  .scenes figcaption { padding: 1.25rem }
+  .scenes h3 { font-size: 1.75rem }
+}
+@media (min-width: 950px) {
+  #saver, #phone {
+    display: grid;
+    grid-template-columns: 1.24fr 1fr;
+    align-items: center;
+    gap: clamp(42px, 5.4vw, 92px);
+  }
+  .preview { margin: 0; width: 100%; border-radius: 26px }
+  section:has(details[open]) { align-items: start }
+  section:has(details[open]) .preview { position: sticky; top: 2rem }
+  .handset { aspect-ratio: 1.35 }
+  section h2 + p { font-size: 1.125rem; line-height: 1.55 }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth }
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --paper: #eff7f8;
+    --text: #07273a;
+    --muted: #345362;
+    --accent: #076869;
+    --button: #83e0d1;
+    --line: #14334733;
+  }
+}

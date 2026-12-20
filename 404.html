@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Underwater</title>
+  <style>
+    body { background: #041421; color: #f3fbff; font: 1.15rem system-ui; margin: 20vh 8vw }
+    h1 { font: 400 clamp(2.5rem, 7vw, 6rem) Georgia, serif }
+    a { color: #90ebdf }
+  </style>
+</head>
+<body>
+  <h1>Page not found</h1>
+  <a href="./">Back to downloads</a>
+  <script>
+    const parts = location.pathname.split('/');
+    const root = parts.indexOf('oceans');
+    if (root > 0) document.querySelector('a').href = '../'.repeat(parts.length - root - 2) + './';
+  </script>
+</body>
+</html>
